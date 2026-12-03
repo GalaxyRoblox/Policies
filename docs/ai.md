@@ -23,3 +23,9 @@ Using AI to call mechanical mesh manipulation code is currently prohibited. For 
 Using LLMs to generate code within Galaxy inside the dev team is acceptable and encouraged. All generated code must be reviewed by a human before it is shipped to main. It is additionally acceptable and encouraged to use AI to review changes to flag potential mistakes to the human reviewing a patch.
 
 Galaxy's codebase is confidential information, and only trusted AI providers are to be used with it. Currently, it is only permissible to use OpenAI, Anthropic, Google, or your own hardware as an inference provider. Avoid contributing Galaxy's codebase to training data.
+
+## AI Prose
+
+Within human-reviewed code, small snippets of prose (notification contents, UI text, etc.) are permitted, but discouraged. Keep in mind that human-authored text universally reads more pleasantly, and you are encouraged to write your own prose.
+
+Using AI to write large blocks of prose (e.g. Galaxy lore, ship descriptions intended for player consumption, etc.) is prohibited.
