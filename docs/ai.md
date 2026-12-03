@@ -24,6 +24,8 @@ Using LLMs to generate code within Galaxy inside the dev team is acceptable and 
 
 Galaxy's codebase is confidential information, and only trusted AI providers are to be used with it. Currently, it is only permissible to use OpenAI, Anthropic, Google, or your own hardware as an inference provider. Avoid contributing Galaxy's codebase to training data.
 
+Developers using LLMs to write code must review their own code and test that it works as best they can **before** requesting review from other devs. Giving AI-generated code to other devs to review is a "slop grenade" and provides negative value to the team.
+
 ## AI Prose
 
 Within human-reviewed code, small snippets of prose (notification contents, UI text, etc.) are permitted, but discouraged. Keep in mind that human-authored text universally reads more pleasantly, and you are encouraged to write your own prose.
