@@ -2,9 +2,9 @@
 
 This document governs the AI usage of Galaxy development staff members and external collaborators.
 
-## AI Imagery
+## AI Assets
 
-In short: absolutely not. Generative AI for art assets in Galaxy is entirely prohibited. No AI imagery is to be displayed in Galaxy or used to represent Galaxy under any circumstances. This includes Decals/ImageLabels, textures, and models. Anyone intentionally contributing AI-generated imagery to Galaxy will be immediately removed from the staff team, or if an external collaborator, collaborations will be ceased.
+In short: absolutely not. Generative AI for art assets in Galaxy is entirely prohibited. No AI imagery or audio is to be used in Galaxy or to represent Galaxy under any circumstances. This includes Decals/ImageLabels, textures, models, sounds, and music. Anyone intentionally contributing AI-generated imagery to Galaxy will be immediately removed from the staff team, or if an external collaborator, collaborations will be ceased.
 
 If an agreement is made to cease the use of AI imagery, rejoining the staff team or resuming collaborations is allowable.
 
@@ -17,6 +17,12 @@ It is acceptable to use language models to manipulate the values inside the Conf
 It is acceptable to use language models to write code to mechanically manipulate model files. For example, rescaling a model or changing the color of an existing part/mesh is okay.
 
 Using AI to call mechanical mesh manipulation code is currently prohibited. For the time being, if we want to decimate a mesh, a human is required to open Blender and click the decimate button.
+
+### Exception: Voicelines
+
+Unfortunately, the Galaxy community and broader Roblox freelancing community do not presently include voice actors with acceptable recording studios to produce the voicelines we use in-game. Generative AI is used to create voicelines when no human is available to create the relevant asset.
+
+If you have the recording studio setup and voice acting talent to replace an existing AI-generated voiceline that is currently in the game, please open a ticket in the [Galaxy Support Discord server](https://discord.gg/S2gvNbvA9f). We would love to eliminate any AI-generated voicelines in the game ASAP.
 
 ## AI Code
 
