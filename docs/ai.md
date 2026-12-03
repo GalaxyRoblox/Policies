@@ -4,9 +4,9 @@ This document governs the AI usage of Galaxy development staff members and exter
 
 ## AI Assets
 
-In short: absolutely not. Generative AI for art assets in Galaxy is entirely prohibited. No AI imagery or audio is to be used in Galaxy or to represent Galaxy under any circumstances. This includes Decals/ImageLabels, textures, models, sounds, and music. Anyone intentionally contributing AI-generated imagery to Galaxy will be immediately removed from the staff team, or if an external collaborator, collaborations will be ceased.
+In short: absolutely not. Generative AI for art assets in Galaxy is entirely prohibited. No AI imagery or audio is to be used in Galaxy or to represent Galaxy under any circumstances. This includes Decals/ImageLabels, textures, models, sounds, and music. Anyone intentionally contributing AI-generated assets to Galaxy will be immediately removed from the staff team, or if an external collaborator, collaborations will be ceased.
 
-If an agreement is made to cease the use of AI imagery, rejoining the staff team or resuming collaborations is allowable.
+If an agreement is made to cease the use of AI asset generation, rejoining the staff team or resuming collaborations is allowable.
 
 ### Exception: Data within models
 
