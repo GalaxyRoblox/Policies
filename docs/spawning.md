@@ -1,6 +1,6 @@
 # Galaxy Boss Spawning Policy
 
-This policy governs how Devs and Admins spawn boss fleets in Galaxy using `/server-event`. No other staff members may spawn fleets. This policy supersedes all prior staff spawning policies.
+This policy governs how Devs, Dev Advisors and Admins spawn boss fleets in Galaxy using `/server-event`. No other staff members may spawn fleets. This policy supersedes all prior staff spawning policies.
 
 ## Targeting
 
