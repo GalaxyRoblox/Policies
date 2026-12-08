@@ -12,6 +12,7 @@
 *[DM]: Discord Manager
 *[LA]: Lead Admin
 *[MM]: Mod Manager
+*[HR]: High Rank (A collective term for the senior staff listed above)
 
 *[US]: United States of America
 *[USA]: United States of America
