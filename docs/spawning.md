@@ -35,7 +35,7 @@ All staff can see NPC spawns in the staff server. Check it before you spawn anyt
 
 ## Cooldowns
 
-Follow every cooldown listed below. If a cooldown has already been reached, you may ask the Dev Director for special permission to exceed it. Weekly cooldowns reset every Sunday at midnight UTC.
+Follow every cooldown listed below. If a cooldown has already been reached, you may ask the Dev Director or Head of Staff for special permission to exceed it. Weekly cooldowns reset every Sunday at midnight UTC.
 
 | Fleet                 | Per Staff Member  | Across the Staff Team |
 | --------------------- | :---------------: | :-------------------: |
