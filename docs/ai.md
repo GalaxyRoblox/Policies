@@ -37,3 +37,5 @@ Developers using LLMs to write code must review their own code and test that it 
 Within human-reviewed code, small snippets of prose (notification contents, UI text, etc.) are permitted, but discouraged. Keep in mind that human-authored text universally reads more pleasantly, and you are encouraged to write your own prose.
 
 Using AI to write large blocks of prose (e.g. Galaxy lore, ship descriptions intended for player consumption, etc.) is prohibited.
+
+AI proofreading is acceptable, including applying AI-proposed typo and grammar fixes, provided a human authored the content. AI-enhanced find/replace is also allowable (for example, changing the class in a ship's description when changing its class).
